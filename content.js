@@ -1,5 +1,8 @@
 // content.js - Content Script
 
+// [ADDED] guard against duplicate re-injection of content script
+if (typeof window.__svgCollectorLoaded === 'undefined') {
+window.__svgCollectorLoaded = true;
 const MAX_CONCURRENT_FETCHES = 5;
 const LARGE_SVG_THRESHOLD = 5 * 1024 * 1024;
 
@@ -595,4 +598,6 @@ function isColorWhiteOrBlack(color) {
   } catch (e) {
     return false;
   }
+}
+// [ADDED] end of re-injection guard
 }

@@ -4,7 +4,7 @@
 
 # SVG Collector
 
-![Version](https://img.shields.io/badge/version-1.3-green.svg)
+![Version](https://img.shields.io/badge/version-1.5-green.svg)
 
 **SVG Collector** is a Chrome / Edge browser extension designed to discover, preview, inspect, and export SVG vectors directly from any web page.
 
